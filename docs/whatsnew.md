@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Internal improvements
+
+- Add testing on Python 3.15
+
 ## Version 2.6.2
 
 *Released December 7, 2026*
